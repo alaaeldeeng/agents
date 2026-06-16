@@ -84,7 +84,7 @@
     "drizzle-kit": "^0.31.5",
     "husky": "^9.1.6",
     "lint-staged": "^16.1.5",
-    "turbo": "^2.7.0",
+    "turbo": "^2.9.14",
     "unique-names-generator": "^4.7.1",
     "vitest": "^3.2.4"
   },
